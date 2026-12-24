@@ -1,0 +1,1 @@
+No software license is included yet. Choose a license for your own code only after deciding how to handle the source documents in data/raw/. The source documents may have separate terms and should not automatically be assumed to be covered by a code license.
